@@ -165,7 +165,8 @@ html = r'''<!DOCTYPE html>
       </header>
 
       <figure class="article-cover">
-        <img src="https://images.pexels.com/photos/5905700/pexels-photo-5905700.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400" alt="Student reviewing notes and academic work at a desk" loading="eager">
+        <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=900"
+     alt="Student working on a laptop and reviewing academic documents">
       </figure>
 
       <article class="article-content">
