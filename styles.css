@@ -44,3 +44,71 @@ body{animation:page-in .45s ease both}
 .site-logo{display:block;width:190px;height:66px;object-fit:contain;object-position:left center}
 .footer .site-logo{filter:none;width:190px;height:66px}
 @media(max-width:600px){.site-logo{width:145px;height:54px}.footer .site-logo{width:170px;height:60px}}
+/* PEEL DIAGRAM */
+.peel-diagram {
+    margin: 30px 0;
+    padding: 24px;
+    background: #f5f8f5;
+    border: 1px solid #dce8dd;
+    border-radius: 12px;
+}
+
+.peel-diagram h3 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.peel-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.peel-step {
+    background: #ffffff;
+    border: 1px solid #dce8dd;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+}
+
+.peel-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--green);
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.peel-step h4 {
+    margin: 12px 0 8px;
+}
+
+.peel-step p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.peel-note {
+    margin-bottom: 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+@media (max-width: 700px) {
+    .peel-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .peel-steps {
+        grid-template-columns: 1fr;
+    }
+}
