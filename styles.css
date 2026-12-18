@@ -112,3 +112,9 @@ body{animation:page-in .45s ease both}
         grid-template-columns: 1fr;
     }
 }
+.article-content a:not(.btn) {
+    color: var(--green2);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
