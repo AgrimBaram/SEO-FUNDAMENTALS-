@@ -5,16 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Assignment Deadline Planning Guide | Assignment Helper</title>
-    <meta name="description" content="Learn how to plan assignment deadlines, divide research and writing tasks, manage study time, avoid procrastination and submit assignments on time.">
-    <meta name="keywords" content="how to plan an assignment, assignment deadline planning, assignment time management, student study schedule, assignment planner, avoid procrastination">
+    <title>How to Plan an Assignment Deadline | Assignment Helper</title>
+    <meta name="description" content="Learn how to plan an assignment deadline with a practical study schedule, a seven-day assignment plan, time estimates and a free deadline calculator.">
+    <meta name="keywords" content="how to plan an assignment deadline, assignment deadline planner, assignment time management, student study schedule, seven-day assignment plan">
     <meta name="author" content="Agrim Baram">
 
     <link rel="canonical" href="https://agrimbaram.github.io/SEO-FUNDAMENTALS-/deadline-plan.html">
 
     <meta property="og:type" content="article">
-    <meta property="og:title" content="A Realistic Way to Plan an Assignment Deadline">
-    <meta property="og:description" content="A practical guide to organising assignment tasks, managing study time and meeting academic deadlines.">
+    <meta property="og:title" content="How to Plan an Assignment Deadline">
+    <meta property="og:description" content="Plan assignment tasks, estimate study time and organise a realistic schedule before your submission deadline.">
     <meta property="og:url" content="https://agrimbaram.github.io/SEO-FUNDAMENTALS-/deadline-plan.html">
     <meta property="og:site_name" content="Assignment Helper">
     <meta name="twitter:card" content="summary">
@@ -431,6 +431,86 @@
             font-size: 13px;
         }
 
+        /* Keep the article image responsive on desktop and mobile. */
+        .article-figure {
+            width: 100%;
+            max-width: 100%;
+            margin: 25px auto 30px;
+            overflow: hidden;
+        }
+
+        .article-figure img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Assignment deadline calculator */
+        .deadline-calculator {
+            background: #f7faf7;
+            border: 1px solid #dce9df;
+            border-radius: 10px;
+            padding: 22px;
+            margin: 24px 0;
+        }
+
+        .deadline-calculator .calculator-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            margin: 18px 0;
+        }
+
+        .deadline-calculator .calculator-grid > div {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .deadline-calculator label {
+            display: block;
+            min-height: 3em; /* Keeps all three input fields aligned */
+            line-height: 1.5;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 7px;
+        }
+
+        .deadline-calculator input {
+            width: 100%;
+            min-width: 0;
+            padding: 11px 12px;
+            border: 1px solid #cbd8ce;
+            border-radius: 6px;
+            background: #fff;
+            color: var(--ink);
+            font: inherit;
+        }
+
+        .deadline-calculator button {
+            border: 0;
+            border-radius: 6px;
+            padding: 12px 18px;
+            background: var(--green);
+            color: #fff;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .deadline-calculator button:hover { background: var(--green-dark); }
+        .calculator-result {
+            margin-top: 17px;
+            padding: 15px;
+            background: #fff;
+            border-left: 4px solid var(--green);
+            border-radius: 5px;
+        }
+        .calculator-result p:last-child { margin-bottom: 0; }
+
         @media(max-width: 850px) {
             .article-layout { grid-template-columns: 1fr; }
             .sidebar { position: static; }
@@ -444,6 +524,7 @@
             .article-content { padding: 21px; }
             .article-content h2 { font-size: 23px; }
             .footer-grid { grid-template-columns: 1fr; gap: 27px; }
+            .deadline-calculator .calculator-grid { grid-template-columns: 1fr; }
             .footer-bottom { flex-direction: column; }
         }
     </style>
@@ -590,6 +671,7 @@
             <li><a href="#understand-deadline">Understand the deadline and requirements</a></li>
             <li><a href="#break-tasks">Break the assignment into smaller tasks</a></li>
             <li><a href="#time-estimation">Estimate the time required</a></li>
+            <li><a href="#deadline-calculator">Calculate your assignment study time</a></li>
             <li><a href="#seven-day-plan">A practical seven-day assignment plan</a></li>
             <li><a href="#research-plan">Plan your research properly</a></li>
             <li><a href="#writing-schedule">Create a writing schedule</a></li>
@@ -718,6 +800,11 @@
             Decide which ideas belong in the introduction, main body
             and conclusion. Arrange the discussion logically.
         </p>
+        <p>
+            If you are unsure how to interpret the task before outlining it, use the
+            <a href="assignment-brief.html">assignment brief reading guide</a> to identify
+            the instruction words and assessment requirements.
+        </p>
 
         <h3>3.4 Writing the first draft</h3>
         <p>
@@ -800,9 +887,50 @@
         </p>
     </section>
 
+    <section id="deadline-calculator">
+        <h2>5. Calculate Your Assignment Deadline Study Plan</h2>
+        <p>
+            Use this simple calculator to estimate how much study time you can fit
+            before your submission date. Enter the total hours you expect the
+            assignment to require and the number of hours you can realistically
+            study each day. The calculator counts full study days before the due date;
+            it keeps the submission date itself free for a final check or upload.
+        </p>
+
+        <div class="deadline-calculator">
+            <h3>Assignment deadline calculator</h3>
+            <div class="calculator-grid">
+                <div>
+                    <label for="assignmentDueDate">Assignment due date</label>
+                    <input type="date" id="assignmentDueDate" required>
+                </div>
+                <div>
+                    <label for="assignmentHoursNeeded">Estimated total work (hours)</label>
+                    <input type="number" id="assignmentHoursNeeded" min="0.5" step="0.5" value="14.5" required>
+                </div>
+                <div>
+                    <label for="assignmentDailyHours">Available study hours per day</label>
+                    <input type="number" id="assignmentDailyHours" min="0.5" step="0.5" value="2" required>
+                </div>
+            </div>
+            <button type="button" id="calculateDeadlinePlan">Calculate my study plan</button>
+            <div class="calculator-result" id="deadlineCalculatorResult" aria-live="polite">
+                <p>Enter your due date and study availability, then select <strong>Calculate my study plan</strong>.</p>
+            </div>
+            <noscript><p>JavaScript must be enabled to use this calculator. You can still follow the seven-day planning example below.</p></noscript>
+        </div>
+
+        <p>
+            This is a planning estimate, not a guarantee that an assignment can be
+            completed in the calculated time. Increase your estimate if the task
+            involves unfamiliar material, practical work, interviews, data analysis
+            or extensive academic research.
+        </p>
+    </section>
+
 
     <section id="seven-day-plan">
-        <h2>5. A Practical Seven-Day Assignment Planning Timeline</h2>
+        <h2>6. A Practical Seven-Day Assignment Planning Timeline</h2>
 
         <p>
             If you have one week before submission, you can divide
@@ -866,6 +994,37 @@
             <li>Submit before the actual deadline.</li>
             <li>Confirm that the submission was successful.</li>
         </ul>
+        <div class="example-box">
+            <h3>Worked example: a 1,500-word assignment due in seven days</h3>
+            <p>
+                Assume the student estimates 14.5 hours of work using the task table
+                above. The schedule below spreads those hours across the week and
+                leaves the final day for checking and submission.
+            </p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Day</th><th>Planned work</th><th>Time</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Day 1</td><td>Read the brief, identify requirements and prepare the outline</td><td>2 hours</td></tr>
+                        <tr><td>Day 2</td><td>Find and review relevant academic sources</td><td>2 hours</td></tr>
+                        <tr><td>Day 3</td><td>Continue research and organise evidence by section</td><td>2 hours</td></tr>
+                        <tr><td>Day 4</td><td>Draft the introduction and first main sections</td><td>2.5 hours</td></tr>
+                        <tr><td>Day 5</td><td>Complete the remaining main discussion and conclusion</td><td>2.5 hours</td></tr>
+                        <tr><td>Day 6</td><td>Format citations, prepare references and begin editing</td><td>2 hours</td></tr>
+                        <tr><td>Day 7</td><td>Finish proofreading, check the file and submit</td><td>1.5 hours</td></tr>
+                        <tr><th colspan="2">Total planned work</th><th>14.5 hours</th></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                If research takes longer than expected, adjust the writing sessions
+                rather than removing the final review completely. The schedule should
+                change when the actual workload changes.
+            </p>
+        </div>
+
         <!-- DOWNLOADABLE 7-DAY ASSIGNMENT PLANNER -->
 <div class="example-box">
     <h3>Download Your Free 7-Day Assignment Planner</h3>
@@ -889,7 +1048,7 @@
 
 
     <section id="research-plan">
-        <h2>6. How to Plan Your Assignment Research Properly</h2>
+        <h2>7. How to Plan Your Assignment Research Properly</h2>
 
         <p>
             Research is one of the most important stages of academic
@@ -935,7 +1094,7 @@
 
 
     <section id="writing-schedule">
-        <h2>7. Create a Realistic Writing Schedule</h2>
+        <h2>8. Create a Realistic Writing Schedule</h2>
 
         <p>
             A writing schedule should fit around your actual daily
@@ -999,7 +1158,7 @@
 
 
     <section id="prioritisation">
-        <h2>8. How to Prioritise Multiple Assignments</h2>
+        <h2>9. How to Prioritise Multiple Assignments</h2>
 
         <p>
             When several assignments have similar submission dates,
@@ -1042,7 +1201,7 @@
 
 
     <section id="procrastination">
-        <h2>9. How to Manage Procrastination During Assignment Work</h2>
+        <h2>10. How to Manage Procrastination During Assignment Work</h2>
 
         <p>
             Procrastination happens when students delay starting or
@@ -1086,7 +1245,7 @@
 
 
     <section id="study-techniques">
-        <h2>10. Study Techniques That Can Support Assignment Planning</h2>
+        <h2>11. Study Techniques That Can Support Assignment Planning</h2>
 
         <h3>10.1 Pomodoro technique</h3>
         <p>
@@ -1123,7 +1282,7 @@
 
 
     <section id="final-review">
-        <h2>11. Reserve Time for the Final Assignment Review</h2>
+        <h2>12. Reserve Time for the Final Assignment Review</h2>
 
         <p>
             An assignment should not be submitted immediately after
@@ -1175,7 +1334,7 @@
 
 
     <section id="tools">
-        <h2>12. Useful Assignment Planning Tools</h2>
+        <h2>13. Useful Assignment Planning Tools</h2>
 
         <p>
             Digital and traditional planning tools can help students
@@ -1237,7 +1396,7 @@
 
 
     <section id="mistakes">
-        <h2>13. Common Assignment Planning Mistakes</h2>
+        <h2>14. Common Assignment Planning Mistakes</h2>
 
         <h3>13.1 Starting research too late</h3>
         <p>
@@ -1279,7 +1438,7 @@
 
 
     <section id="checklist">
-        <h2>14. Assignment Submission Checklist</h2>
+        <h2>15. Assignment Submission Checklist</h2>
 
         <p>Use this checklist before submitting your academic work.</p>
 
@@ -1307,7 +1466,7 @@
 
 
     <section id="faq">
-        <h2>15. Frequently Asked Questions About Assignment Planning</h2>
+        <h2>16. Frequently Asked Questions About Assignment Planning</h2>
 
         <h3>How early should I start an assignment?</h3>
         <p>
@@ -1367,7 +1526,7 @@
 
 
     <section id="conclusion">
-        <h2>16. Final Thoughts: Make Assignment Planning a Regular Habit</h2>
+        <h2>17. Final Thoughts: Make Assignment Planning a Regular Habit</h2>
 
         <p>
             Completing an assignment on time requires more than knowing
@@ -1548,6 +1707,78 @@
 
     </div>
 </footer>
+
+<script>
+(function () {
+    const dueDateInput = document.getElementById('assignmentDueDate');
+    const hoursNeededInput = document.getElementById('assignmentHoursNeeded');
+    const dailyHoursInput = document.getElementById('assignmentDailyHours');
+    const calculateButton = document.getElementById('calculateDeadlinePlan');
+    const result = document.getElementById('deadlineCalculatorResult');
+
+    if (!dueDateInput || !hoursNeededInput || !dailyHoursInput || !calculateButton || !result) {
+        return;
+    }
+
+    // Use the user's local calendar date as the minimum selectable due date.
+    const today = new Date();
+    const todayLocal = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+        .toISOString().split('T')[0];
+    dueDateInput.min = todayLocal;
+
+    calculateButton.addEventListener('click', function () {
+        const dueDateValue = dueDateInput.value;
+        const totalHours = Number(hoursNeededInput.value);
+        const dailyHours = Number(dailyHoursInput.value);
+
+        if (!dueDateValue || !Number.isFinite(totalHours) || totalHours <= 0 ||
+            !Number.isFinite(dailyHours) || dailyHours <= 0) {
+            result.innerHTML = '<p>Please enter a valid due date, total work hours and daily study hours. All values must be greater than zero.</p>';
+            return;
+        }
+
+        const dueDate = new Date(dueDateValue + 'T00:00:00');
+        const currentDate = new Date();
+        currentDate.setHours(0, 0, 0, 0);
+        const millisecondsPerDay = 24 * 60 * 60 * 1000;
+        const calendarDaysUntilDue = Math.ceil((dueDate - currentDate) / millisecondsPerDay);
+        const studyDays = Math.max(0, calendarDaysUntilDue - 1);
+
+        if (calendarDaysUntilDue < 0) {
+            result.innerHTML = '<p>The selected due date is in the past. Choose today or a future date.</p>';
+            return;
+        }
+
+        if (studyDays === 0) {
+            result.innerHTML = '<p><strong>Your deadline is today or tomorrow.</strong> There are no full days before the due date under this calculator&#39;s method. Prioritise essential checks and confirm whether the task can realistically be completed in the time remaining.</p>';
+            return;
+        }
+
+        const totalAvailableHours = studyDays * dailyHours;
+        const requiredHoursPerDay = totalHours / studyDays;
+        const hoursShort = Math.max(0, totalHours - totalAvailableHours);
+        const requiredText = requiredHoursPerDay.toFixed(1);
+        const capacityText = totalAvailableHours.toFixed(1);
+
+        let message = '<p><strong>Time available:</strong> ' + studyDays +
+            ' full study day(s) before the due date.</p>';
+        message += '<p><strong>Study capacity:</strong> ' + capacityText +
+            ' hour(s) in total at your selected daily availability.</p>';
+        message += '<p><strong>Recommended daily workload:</strong> about ' +
+            requiredText + ' hour(s) per study day to cover ' + totalHours.toFixed(1) +
+            ' estimated hours.</p>';
+
+        if (hoursShort > 0) {
+            message += '<p><strong>Plan adjustment needed:</strong> your current schedule is short by ' +
+                hoursShort.toFixed(1) + ' hour(s). Increase available study time, reduce non-essential tasks where appropriate, or revise the workload estimate. Do not remove the final review without considering the risks.</p>';
+        } else {
+            message += '<p>Your selected daily availability is enough to cover the estimated work. Keep some flexibility for tasks that take longer than expected.</p>';
+        }
+
+        result.innerHTML = message;
+    });
+})();
+</script>
 
 </body>
 </html>
